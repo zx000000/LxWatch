@@ -1,0 +1,17 @@
+Apache License
+Version 2.0, January 2004
+http://www.apache.org/licenses/
+
+LxWatch is licensed under the Apache License, Version 2.0. See
+http://www.apache.org/licenses/LICENSE-2.0 for the full text, or
+use the SPDX identifier Apache-2.0.
+
+Attribution:
+- Shared/LxPreload.js is adapted from the user-api-preload.js of
+  LX Music Mobile (lyswhut/lx-music-mobile, Apache-2.0).
+  The adaptation changes the runtime to Apple JavaScriptCore,
+  implements RSA (NoPadding) with native JS BigInt, and keeps the
+  lx API compatible with LX Music custom sources.
+- LxWatch is not affiliated with LX Music (洛雪音乐) or any music
+  platform. Platform names are used only to identify the source
+  of a song.

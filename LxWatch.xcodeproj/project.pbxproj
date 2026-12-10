@@ -1,0 +1,694 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 56;
+	objects = {
+		00AC37B9039B8BFF0E80D62A = {
+			isa = PBXBuildFile;
+			fileRef = 8AA9B443B10834359B644A4E;
+		};
+		068962987328A93CD0E2E620 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Player.swift";
+			path = "Shared/Player.swift";
+			sourceTree = "<group>";
+		};
+		092D7B354711A859BF5B542D = {
+			isa = PBXTargetDependency;
+			targetProxy = 61A9EEA431E649EBF0522912;
+		};
+		0972AE0380D8F3BD11573E3C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "HomeView.swift";
+			path = "LxWatchWatch/HomeView.swift";
+			sourceTree = "<group>";
+		};
+		0C531B7E8E30EF5B44DE5AB5 = {
+			isa = XCBuildConfiguration;
+			name = "Debug";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				INFOPLIST_FILE = "LxWatchWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_BUNDLE_IDENTIFIER = "com.putao.lxwatch.watchapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "watchos";
+				TARGETED_DEVICE_FAMILY = "4";
+				SWIFT_VERSION = "5.0";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				SKIP_INSTALL = YES;
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				GCC_C_LANGUAGE_STANDARD = "gnu11";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)", );
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		0C6F0B4AA579E76B0E8020F6 = {
+			isa = PBXBuildFile;
+			fileRef = B0A6FD043A93E10B9F9B48FB;
+		};
+		0CDB83AA025E4C78BDD9A7BB = {
+			isa = PBXBuildFile;
+			fileRef = 2435EFB523EB7EB7E1F5E078;
+		};
+		122ABD46F0D2EB02BAD4AA3B = {
+			isa = PBXBuildFile;
+			fileRef = 0972AE0380D8F3BD11573E3C;
+		};
+		12D04D787E90C9B967248BFD = {
+			isa = XCConfigurationList;
+			buildConfigurations = (877A6BA951A2EA0025A2ABE8, 959134B361DD7E21ADEA3164,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		12E30280A82FC0138E664765 = {
+			isa = PBXBuildFile;
+			fileRef = D183465A38F51566B460A0D6;
+		};
+		1668645747C5D7C510251B04 = {
+			isa = PBXBuildFile;
+			fileRef = 068962987328A93CD0E2E620;
+		};
+		1A474AE34889CC14CF6F3AA7 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = EE4B1C04CC4FCA9A513BAE46;
+			buildPhases = (EDE91CC2160CECA101F1F3E8, DB04C368F7AD52BE9AE23FAE, DA26AA52E251D7CA8DB725F3,);
+			buildRules = ();
+			dependencies = ();
+			name = "LxWatchWatch";
+			productName = "LxWatchWatch";
+			productReference = ABB217AE039EB9EFED5B9F29;
+			productType = "com.apple.product-type.application.watchapp2";
+		};
+		2435EFB523EB7EB7E1F5E078 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SourceStore.swift";
+			path = "Shared/SourceStore.swift";
+			sourceTree = "<group>";
+		};
+		26306B3BF844602A8BDDE0A8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Lyrics.swift";
+			path = "Shared/Lyrics.swift";
+			sourceTree = "<group>";
+		};
+		2B5FFCBC2FF3D4DF5FC4682C = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "AppSettings.swift";
+			path = "Shared/AppSettings.swift";
+			sourceTree = "<group>";
+		};
+		2C171D128BC77A694B16891A = {
+			isa = PBXBuildFile;
+			fileRef = EBE57A11DE0B5CBA2E63234D;
+		};
+		30A14C36C987D5A6B3846C55 = {
+			isa = XCBuildConfiguration;
+			name = "Release";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				INFOPLIST_FILE = "LxWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_BUNDLE_IDENTIFIER = "com.putao.lxwatch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = "s";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		33A599EA6209CA9943109EF9 = {
+			isa = PBXBuildFile;
+			fileRef = 44BAF8189047A06A97184A29;
+		};
+		34F3942CAC30B5B7A5CEF7DF = {
+			isa = PBXBuildFile;
+			fileRef = 60016A5BF1655EC7FC1616B5;
+		};
+		37567E82C29A8EC3960196EB = {
+			isa = PBXGroup;
+			children = (B0A6FD043A93E10B9F9B48FB, EBFFE233050BC15FA0D0EBC9, AFD72A64B86E5745918BE353, 496162200213C38958EFF966, 6E17691A69780E665934C245,);
+			name = "LxWatch";
+			sourceTree = "<group>";
+		};
+		3AB9590AAAD5D5253825B14E = {
+			isa = PBXBuildFile;
+			fileRef = EBFFE233050BC15FA0D0EBC9;
+		};
+		3D3CEB9C2B63008EB07068D8 = {
+			isa = PBXBuildFile;
+			fileRef = C6159C4BA770CA286340376E;
+		};
+		3E6049A15AF5292E47E88970 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ITunesSource.swift";
+			path = "Shared/ITunesSource.swift";
+			sourceTree = "<group>";
+		};
+		3EC5D7FA22EF6E46A79BA03F = {
+			isa = PBXBuildFile;
+			fileRef = 26306B3BF844602A8BDDE0A8;
+		};
+		41A81A5CD9716D6320F53C86 = {
+			isa = PBXGroup;
+			children = (FD2ABFD249CABCC14E2D751A, 73240FB61219561B55E0E576, 0972AE0380D8F3BD11573E3C, 8AA9B443B10834359B644A4E, 49C9109304435B9E83BFD631, 60016A5BF1655EC7FC1616B5, D183465A38F51566B460A0D6, D79D44E4FB339F72DE9867B5, 72D8168D5FBD1446EAEE4991,);
+			name = "LxWatchWatch";
+			sourceTree = "<group>";
+		};
+		44BAF8189047A06A97184A29 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Crypto.swift";
+			path = "Shared/Crypto.swift";
+			sourceTree = "<group>";
+		};
+		44C7E229889FE9D1BB841A79 = {
+			isa = PBXGroup;
+			children = (A08D946DA3452D18914C94D8, 44BAF8189047A06A97184A29, 26306B3BF844602A8BDDE0A8, 2B5FFCBC2FF3D4DF5FC4682C, 6AC41C9AB17D4EB57438C28A, C6159C4BA770CA286340376E, 3E6049A15AF5292E47E88970, 068962987328A93CD0E2E620, 2435EFB523EB7EB7E1F5E078, EBE57A11DE0B5CBA2E63234D,);
+			name = "Shared";
+			sourceTree = "<group>";
+		};
+		44F92EC7FA3CC74116F5791E = {
+			isa = PBXBuildFile;
+			fileRef = EBE57A11DE0B5CBA2E63234D;
+		};
+		4738D7CC541DE991EC89D535 = {
+			isa = PBXBuildFile;
+			fileRef = 44BAF8189047A06A97184A29;
+		};
+		496162200213C38958EFF966 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = "Info.plist";
+			path = "LxWatch/Info.plist";
+			sourceTree = "<group>";
+		};
+		49C9109304435B9E83BFD631 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "NowPlayingView.swift";
+			path = "LxWatchWatch/NowPlayingView.swift";
+			sourceTree = "<group>";
+		};
+		49F340E6EDB46C0EFC4C9A78 = {
+			isa = PBXBuildFile;
+			fileRef = 6E17691A69780E665934C245;
+		};
+		4BBB5035908EB83618490DA9 = {
+			isa = PBXBuildFile;
+			fileRef = 49C9109304435B9E83BFD631;
+		};
+		4EA4478716AABBA0CE681724 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (EFE1A97F8A55E95FB0B18CA1, 30A14C36C987D5A6B3846C55,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		5151B46607EBC8890D8DFCC2 = {
+			isa = PBXGroup;
+			children = (57157261AC48F9302A3B476E, ABB217AE039EB9EFED5B9F29,);
+			name = "Products";
+			sourceTree = "<group>";
+		};
+		57157261AC48F9302A3B476E = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "LxWatch.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		583D5D82B072D48AF0038E2D = {
+			isa = PBXBuildFile;
+			fileRef = 26306B3BF844602A8BDDE0A8;
+		};
+		5E3C73F77BEA310C87DE2CE1 = {
+			isa = PBXBuildFile;
+			fileRef = ABB217AE039EB9EFED5B9F29;
+			settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); };
+		};
+		60016A5BF1655EC7FC1616B5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LibraryView.swift";
+			path = "LxWatchWatch/LibraryView.swift";
+			sourceTree = "<group>";
+		};
+		61A9EEA431E649EBF0522912 = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 98F54143AB4E86B28C3AFEE0;
+			proxyType = 1;
+			remoteGlobalIDString = 1A474AE34889CC14CF6F3AA7;
+			remoteInfo = "LxWatchWatch";
+		};
+		649BF628AB543BCEE70A4929 = {
+			isa = PBXBuildFile;
+			fileRef = A08D946DA3452D18914C94D8;
+		};
+		652AFB55AC6DA534528C2A2B = {
+			isa = PBXBuildFile;
+			fileRef = FD2ABFD249CABCC14E2D751A;
+		};
+		673E3E6D3F1E1D3D0CE95F78 = {
+			isa = PBXBuildFile;
+			fileRef = AFD72A64B86E5745918BE353;
+		};
+		6AC41C9AB17D4EB57438C28A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LxSourceEngine.swift";
+			path = "Shared/LxSourceEngine.swift";
+			sourceTree = "<group>";
+		};
+		6E17691A69780E665934C245 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = "Assets.xcassets";
+			path = "LxWatch/Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		72D8168D5FBD1446EAEE4991 = {
+			isa = PBXFileReference;
+			lastKnownFileType = folder.assetcatalog;
+			name = "Assets.xcassets";
+			path = "LxWatchWatch/Assets.xcassets";
+			sourceTree = "<group>";
+		};
+		73240FB61219561B55E0E576 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "WatchComponents.swift";
+			path = "LxWatchWatch/WatchComponents.swift";
+			sourceTree = "<group>";
+		};
+		7BF34CDB417CC94CD47085C7 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (649BF628AB543BCEE70A4929, 33A599EA6209CA9943109EF9, 3EC5D7FA22EF6E46A79BA03F, EC0B94BC1BF2BAA5E61163E5, CEB82D2FFD380BCECBF246A7, 3D3CEB9C2B63008EB07068D8, 81C9B715AF873F4F7C88AF04, 1668645747C5D7C510251B04, 0CDB83AA025E4C78BDD9A7BB, 0C6F0B4AA579E76B0E8020F6, 3AB9590AAAD5D5253825B14E, 673E3E6D3F1E1D3D0CE95F78,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		81C9B715AF873F4F7C88AF04 = {
+			isa = PBXBuildFile;
+			fileRef = 3E6049A15AF5292E47E88970;
+		};
+		8388E607FC1D8F426F2F4573 = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		858B7E5ED4E2CA00D650DB2C = {
+			isa = PBXBuildFile;
+			fileRef = A08D946DA3452D18914C94D8;
+		};
+		877A6BA951A2EA0025A2ABE8 = {
+			isa = XCBuildConfiguration;
+			name = "Debug";
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu11";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LOCALIZATION_PREFS = "";
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)", );
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		8AA9B443B10834359B644A4E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SearchView.swift";
+			path = "LxWatchWatch/SearchView.swift";
+			sourceTree = "<group>";
+		};
+		8AC7C69FC3A96013E01CE219 = {
+			isa = PBXBuildFile;
+			fileRef = 2435EFB523EB7EB7E1F5E078;
+		};
+		8B74661D0BF1248D7B0AC3AC = {
+			isa = PBXBuildFile;
+			fileRef = 73240FB61219561B55E0E576;
+		};
+		8BA0A3C82B0B868FA47CEBA0 = {
+			isa = XCBuildConfiguration;
+			name = "Release";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				INFOPLIST_FILE = "LxWatchWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_BUNDLE_IDENTIFIER = "com.putao.lxwatch.watchapp";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "watchos";
+				TARGETED_DEVICE_FAMILY = "4";
+				SWIFT_VERSION = "5.0";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				SKIP_INSTALL = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = "s";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		959134B361DD7E21ADEA3164 = {
+			isa = XCBuildConfiguration;
+			name = "Release";
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = "gnu11";
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				LOCALIZATION_PREFS = "";
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = "iphoneos";
+				SWIFT_VERSION = "5.0";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				WATCHOS_DEPLOYMENT_TARGET = "10.0";
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				GCC_OPTIMIZATION_LEVEL = "s";
+				SWIFT_COMPILATION_MODE = "wholemodule";
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+			};
+		};
+		98F54143AB4E86B28C3AFEE0 = {
+			isa = PBXProject;
+			attributes = {
+				LastUpgradeCheck = 1600;
+				TargetAttributes = {
+					DAC66DDE62B7AF323A0B53C2 = {
+						CreatedOnToolsVersion = 16.0;
+						ProvisioningStyle = Automatic;
+					};
+					1A474AE34889CC14CF6F3AA7 = {
+						CreatedOnToolsVersion = 16.0;
+						ProvisioningStyle = Automatic;
+					};
+				};
+			};
+			buildConfigurationList = 12D04D787E90C9B967248BFD;
+			compatibilityVersion = "Xcode 14.0";
+			developmentRegion = "en";
+			hasScannedForEncodings = 0;
+			knownRegions = (en, Base, );
+			mainGroup = ADCF10F76EBF2A74473E9DC4;
+			productRefGroup = 5151B46607EBC8890D8DFCC2;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (DAC66DDE62B7AF323A0B53C2, 1A474AE34889CC14CF6F3AA7,);
+		};
+		A075CAB59648AB5231FC83A6 = {
+			isa = PBXBuildFile;
+			fileRef = C6159C4BA770CA286340376E;
+		};
+		A08D946DA3452D18914C94D8 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "Models.swift";
+			path = "Shared/Models.swift";
+			sourceTree = "<group>";
+		};
+		A1A905B53CF920F4E0FD3750 = {
+			isa = PBXBuildFile;
+			fileRef = 6AC41C9AB17D4EB57438C28A;
+		};
+		AA6BF85B7C88897637D4EEAC = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 16;
+			files = (5E3C73F77BEA310C87DE2CE1,);
+			name = "Embed Watch Content";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		ABB217AE039EB9EFED5B9F29 = {
+			isa = PBXFileReference;
+			explicitFileType = "wrapper.application";
+			includeInIndex = 0;
+			path = "LxWatchWatch.app";
+			sourceTree = BUILT_PRODUCTS_DIR;
+		};
+		ADCF10F76EBF2A74473E9DC4 = {
+			isa = PBXGroup;
+			children = (37567E82C29A8EC3960196EB, 41A81A5CD9716D6320F53C86, 44C7E229889FE9D1BB841A79, 5151B46607EBC8890D8DFCC2,);
+			name = "LxWatch";
+			sourceTree = "<group>";
+		};
+		AFD72A64B86E5745918BE353 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SourceImportView.swift";
+			path = "LxWatch/SourceImportView.swift";
+			sourceTree = "<group>";
+		};
+		B0A6FD043A93E10B9F9B48FB = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LxWatchApp.swift";
+			path = "LxWatch/LxWatchApp.swift";
+			sourceTree = "<group>";
+		};
+		B4E61B6047E45406DC5033A9 = {
+			isa = PBXBuildFile;
+			fileRef = 2B5FFCBC2FF3D4DF5FC4682C;
+		};
+		B79582B03BE2E2ECE18317DE = {
+			isa = PBXBuildFile;
+			fileRef = 3E6049A15AF5292E47E88970;
+		};
+		C1FB767697BD0FF942251B66 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (44F92EC7FA3CC74116F5791E, 49F340E6EDB46C0EFC4C9A78,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C6159C4BA770CA286340376E = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "PlatformSearch.swift";
+			path = "Shared/PlatformSearch.swift";
+			sourceTree = "<group>";
+		};
+		CEB82D2FFD380BCECBF246A7 = {
+			isa = PBXBuildFile;
+			fileRef = 6AC41C9AB17D4EB57438C28A;
+		};
+		D183465A38F51566B460A0D6 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "SettingsView.swift";
+			path = "LxWatchWatch/SettingsView.swift";
+			sourceTree = "<group>";
+		};
+		D79D44E4FB339F72DE9867B5 = {
+			isa = PBXFileReference;
+			lastKnownFileType = text.plist.xml;
+			name = "Info.plist";
+			path = "LxWatchWatch/Info.plist";
+			sourceTree = "<group>";
+		};
+		DA26AA52E251D7CA8DB725F3 = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (2C171D128BC77A694B16891A, FE258777E16A29967D7BB550,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DAC66DDE62B7AF323A0B53C2 = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 4EA4478716AABBA0CE681724;
+			buildPhases = (7BF34CDB417CC94CD47085C7, 8388E607FC1D8F426F2F4573, C1FB767697BD0FF942251B66, AA6BF85B7C88897637D4EEAC,);
+			buildRules = ();
+			dependencies = (092D7B354711A859BF5B542D,);
+			name = "LxWatch";
+			productName = "LxWatch";
+			productReference = 57157261AC48F9302A3B476E;
+			productType = "com.apple.product-type.application";
+		};
+		DB04C368F7AD52BE9AE23FAE = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = ();
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		DB307A81178D0CD9AFBB1CB1 = {
+			isa = PBXBuildFile;
+			fileRef = 068962987328A93CD0E2E620;
+		};
+		EBE57A11DE0B5CBA2E63234D = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.javascript;
+			name = "LxPreload.js";
+			path = "Shared/LxPreload.js";
+			sourceTree = "<group>";
+		};
+		EBFFE233050BC15FA0D0EBC9 = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "ContentView.swift";
+			path = "LxWatch/ContentView.swift";
+			sourceTree = "<group>";
+		};
+		EC0B94BC1BF2BAA5E61163E5 = {
+			isa = PBXBuildFile;
+			fileRef = 2B5FFCBC2FF3D4DF5FC4682C;
+		};
+		EDE91CC2160CECA101F1F3E8 = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (858B7E5ED4E2CA00D650DB2C, 4738D7CC541DE991EC89D535, 583D5D82B072D48AF0038E2D, B4E61B6047E45406DC5033A9, A1A905B53CF920F4E0FD3750, A075CAB59648AB5231FC83A6, B79582B03BE2E2ECE18317DE, DB307A81178D0CD9AFBB1CB1, 8AC7C69FC3A96013E01CE219, 652AFB55AC6DA534528C2A2B, 8B74661D0BF1248D7B0AC3AC, 122ABD46F0D2EB02BAD4AA3B, 00AC37B9039B8BFF0E80D62A, 4BBB5035908EB83618490DA9, 34F3942CAC30B5B7A5CEF7DF, 12E30280A82FC0138E664765,);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE4B1C04CC4FCA9A513BAE46 = {
+			isa = XCConfigurationList;
+			buildConfigurations = (0C531B7E8E30EF5B44DE5AB5, 8BA0A3C82B0B868FA47CEBA0,);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = "Release";
+		};
+		EFE1A97F8A55E95FB0B18CA1 = {
+			isa = XCBuildConfiguration;
+			name = "Debug";
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = "AppIcon";
+				ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = "AccentColor";
+				CODE_SIGN_STYLE = "Automatic";
+				INFOPLIST_FILE = "LxWatch/Info.plist";
+				LD_RUNPATH_SEARCH_PATHS = ("$(inherited)", "@executable_path/Frameworks", );
+				PRODUCT_BUNDLE_IDENTIFIER = "com.putao.lxwatch";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = "iphoneos";
+				TARGETED_DEVICE_FAMILY = "1,2";
+				SWIFT_VERSION = "5.0";
+				IPHONEOS_DEPLOYMENT_TARGET = "17.0";
+				DEBUG_INFORMATION_FORMAT = "dwarf";
+				GCC_C_LANGUAGE_STANDARD = "gnu11";
+				GCC_OPTIMIZATION_LEVEL = "0";
+				GCC_PREPROCESSOR_DEFINITIONS = ("DEBUG=1", "$(inherited)", );
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = "DEBUG";
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+		};
+		FD2ABFD249CABCC14E2D751A = {
+			isa = PBXFileReference;
+			lastKnownFileType = sourcecode.swift;
+			name = "LxWatchWatchApp.swift";
+			path = "LxWatchWatch/LxWatchWatchApp.swift";
+			sourceTree = "<group>";
+		};
+		FE258777E16A29967D7BB550 = {
+			isa = PBXBuildFile;
+			fileRef = 72D8168D5FBD1446EAEE4991;
+		};
+	};
+	rootObject = 98F54143AB4E86B28C3AFEE0;
+}
